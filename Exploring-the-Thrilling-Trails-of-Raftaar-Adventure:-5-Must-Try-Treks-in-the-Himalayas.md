@@ -1,5 +1,4 @@
-**Introduction
-**
+**Introduction**
 
 The Himalayas, with their majestic peaks and breathtaking landscapes, offer a paradise for adventure enthusiasts. Among the myriad of thrilling activities available, trekking stands out as an immersive experience that allows you to connect with nature while challenging yourself physically and mentally. In this article, we will explore five exhilarating treks offered by [Raftaar Adventure](https://raftaaradventure.in/), a leading adventure tour operator, that will take you on a journey of a lifetime. From the serene Ali Bedni Bugyal Trek to the mystical Roopkund Trek, each expedition promises unforgettable memories and a deep sense of accomplishment.
 
@@ -15,7 +14,7 @@ Unraveling the Mysteries of the Skeleton Lake
 
 Embark on the [Roopkund Trek](https://raftaaradventure.in/roopkund-trek/) and delve into the intriguing mystery surrounding the Skeleton Lake. This high-altitude trek takes you to the famous Roopkund Lake, known for its eerie sight of human skeletons scattered around its shores. The journey starts from Lohajung and encompasses diverse landscapes, from dense forests to snow-clad trails. As you hike along the glacial terrain, the captivating views of Mt. Trishul and Mt. Nanda Ghunti will leave you awe-struck. Reaching the Roopkund Lake, you'll witness firsthand the ancient remains that have intrigued scientists and explorers for decades. This trek offers a perfect blend of adventure and history, making it an unforgettable experience.
 
-3. Ronti Saddle Trek
+**3. Ronti Saddle Trek**
 
 Conquer the Himalayan Passes
 
